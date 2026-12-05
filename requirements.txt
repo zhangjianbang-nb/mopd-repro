@@ -1,0 +1,6 @@
+# Core: pure PyTorch reference implementation + tests (CPU-friendly).
+torch>=2.0
+numpy
+
+# Optional: only needed for scripts/run_mopd.py with a real local HF checkpoint.
+# transformers>=4.40
